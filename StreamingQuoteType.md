@@ -2,7 +2,7 @@
 
 Quote type codes used in WebSocket [PricingData](PricingData) messages.
 
-These are **integer** codes used by the protobuf stream, different from the string-based `QuoteType` used by REST endpoints.
+These are **integer** codes used by the protobuf stream, different from the string-based [QuoteType](QuoteType) used by REST endpoints.
 
 ```python
 from pyahoo import StreamingQuoteType
