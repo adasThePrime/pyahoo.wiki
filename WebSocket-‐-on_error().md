@@ -8,11 +8,11 @@ This can be used as a decorator or as a method. If no callback is provided, the 
 
 ```python
 def on_error(
-        self,
-        callback: ErrorCallback | None = None,
-        *,
-        exceptions: type[Exception] | list[type[Exception]] | str | list[str] | None = None
-    ) -> ErrorCallback | Callable[[ErrorCallback], ErrorCallback]
+    self,
+    callback: ErrorCallback | None = None,
+    *,
+    exceptions: type[Exception] | list[type[Exception]] | str | list[str] | None = None
+) -> ErrorCallback | Callable[[ErrorCallback], ErrorCallback]
 ```
 
 ## Parameters
