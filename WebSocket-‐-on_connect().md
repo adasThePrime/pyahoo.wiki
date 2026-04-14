@@ -37,3 +37,9 @@ def on_connect():
     print("Connected to WebSocket!")
 ws.on_connect(on_connect)
 ```
+
+## See Also
+
+- [WebSocket](../WebSocket)
+- [LifecycleCallback](../LifecycleCallback)
+- [on_disconnect()](../WebSocket-‐-on_disconnect())
