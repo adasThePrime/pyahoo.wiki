@@ -4,12 +4,15 @@ Register a callback invoked when the WebSocket successfully connects or reconnec
 
 This can be used as a decorator or as a method. If no callback is provided, the method returns a decorator that can be used to register a callback.
 
+> [!NOTE]
+> The registered callback may be invoked multiple times during the lifespan of the WebSocket client.
+
 ## Signature
 
 ```python
 def on_connect(
         self, callback: LifecycleCallback | None = None    
-    ) -> LifecycleCallback | Callable[[LifecycleCallback], LifecycleCallback]:
+    ) -> LifecycleCallback | Callable[[LifecycleCallback], LifecycleCallback]
 ```
 
 ## Parameters
