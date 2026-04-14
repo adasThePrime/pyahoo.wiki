@@ -11,8 +11,8 @@ This can be used as a decorator or as a method. If no callback is provided, the 
 
 ```python
 def on_disconnect(
-        self, callback: LifecycleCallback | None = None
-    ) -> LifecycleCallback | Callable[[LifecycleCallback], LifecycleCallback]
+    self, callback: LifecycleCallback | None = None
+) -> LifecycleCallback | Callable[[LifecycleCallback], LifecycleCallback]
 ```
 
 ## Parameters
