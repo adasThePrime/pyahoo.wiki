@@ -12,7 +12,7 @@ def on_error(
     callback: ErrorCallback | None = None,
     *,
     exceptions: type[Exception] | list[type[Exception]] | str | list[str] | None = None
-) -> ErrorCallback | Callable[[ErrorCallback], ErrorCallback]
+    ) -> ErrorCallback | Callable[[ErrorCallback], ErrorCallback]
 ```
 
 ## Parameters
@@ -48,3 +48,8 @@ def handle_specific(error): ...
 def handle_all(error): ...
 ws.on_error(handle_all)
 ```
+
+## See Also
+
+- [WebSocket](WebSocket)
+- [ErrorCallback](ErrorCallback)
